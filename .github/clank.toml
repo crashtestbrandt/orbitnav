@@ -20,6 +20,7 @@ Pull request titles follow `<type>(<area>) <plain description>`, where type is o
 docs, test, build, chore, and area is the part of the addon the change lands in. The title is quoted in release notes.
 Write the pull request description as short bullets, stating plainly what changed and what it now does.
 """
+setup = ["cd native && cargo fetch --locked"]
 check = [
   "cd native && cargo fmt --all --check",
   "cd native && cargo clippy --workspace --all-targets -- -D warnings",
